@@ -1,16 +1,24 @@
-<h1 align="center">Hi 👋, I'm Enrique</h1>
-<h3 align="center">A passionate frontend developer.</h3>
+## Hi, I'm Enrique 👋
 
-- 🔭 I’m currently working on **my portfolio for my futures projects.**
+**Front-End Developer** · React · Next.js · TypeScript · WordPress — based in Caracas, Venezuela (GMT-4), working remotely.
 
-- 🌱 I’m currently learning and practice **React, Framework, libraries.**
+I build dealer websites at **Leadbox Inc.** (15+ sites shipped: custom WordPress child themes with Tailwind/SCSS/PHP, Figma-to-production, HubSpot CRM integrations) and grow my own projects into real, tested applications.
 
-- 📫 How to reach me **enriqofm14@gmail.com**
+### What I care about
+- **Typed, tested code** — TypeScript strict mode, pure business logic covered by Vitest
+- **Performance & accessibility** — Lighthouse audits, semantic HTML, keyboard-friendly UI
+- **AI as a tool, not a crutch** — I plan the change, use Claude Code to speed up scaffolding, refactors and reviews, and verify everything with tests and my own review before it ships
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/enrique-farreras-196820143" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/enrique-farreras-196820143" height="30" width="40" /></a>
-</p>
+### Featured projects
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Pet's Shop**](https://github.com/kikenriq/pets-shop) | E-commerce: 38-product catalog with URL-driven filters, SSG product pages, persistent cart, 55 unit tests | Next.js 16 · React 19 · TypeScript · Tailwind 4 · Vitest |
+| [**Devfolio**](https://github.com/kikenriq/Devfolio) | My portfolio: data-driven sections, light/dark theme, SEO metadata | Next.js 15 · Tailwind CSS |
+| [**AnalytiX**](https://github.com/kikenriq/analytix-saas-landing-page) | SaaS landing with accessible Radix UI primitives and motion | React · TypeScript · Vite · Radix UI |
+| [**Carland**](https://github.com/kikenriq/carland) | Car-rental UI with location, date and time pickers | React · Tailwind CSS |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+### Toolbox
+`React` `Next.js` `TypeScript` `JavaScript` `Tailwind CSS` `SCSS` `PHP` `WordPress` `Gutenberg` `Vitest` `Git` `Figma` `Claude Code`
+
+### Get in touch
+🌐 [ef-dev.netlify.app](https://ef-dev.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/enrique-farreras) · 📫 enriqofm14@gmail.com
